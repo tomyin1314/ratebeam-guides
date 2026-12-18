@@ -1,0 +1,38 @@
+{
+  "schema_version": "2026-12-18",
+  "title": "Shopify Catalog & AI Shopping Shipping Rate Diagnostic Reference (2026)",
+  "maintainer": "Ratebeam (https://ratebeam.app/)",
+  "verified_date": "2026-12-18",
+  "checks": [
+    {
+      "id": "carrier_calculated_omission",
+      "name": "Carrier-Calculated Live Rate Missing in Shopify Catalog",
+      "symptom": "Checkout returns a valid UPS/FedEx/USPS quote, while Shopify Catalog shows Unknown",
+      "root_cause": "Zone relies solely on live carrier-calculated rates without a Shopify-configured flat or weight-based fallback",
+      "free_tool_url": "https://ratebeam.app/shopify-catalog-carrier-calculated-shipping"
+    },
+    {
+      "id": "ai_vs_checkout_mismatch",
+      "name": "AI Shopping Quote vs. Shopify Checkout Fee Mismatch",
+      "symptom": "AI shopping surface implies free or lower shipping while checkout charges more",
+      "root_cause": "Single-item catalog estimates differ from cart-level profiles, destination zones, or conditional fees",
+      "free_tool_url": "https://ratebeam.app/shopify-catalog-shipping-price-mismatch"
+    },
+    {
+      "id": "discount_breaks_free_shipping",
+      "name": "Coupon Code Drops Cart Below Free-Shipping Threshold",
+      "symptom": "Applying a discount code increases total checkout cost by triggering standard shipping",
+      "root_cause": "Free-shipping minimum evaluated on post-discount subtotal rather than single-item retail price",
+      "free_tool_url": "https://ratebeam.app/shopify-discount-free-shipping-calculator"
+    },
+    {
+      "id": "shopify_markets_delivery_migration",
+      "name": "Shopify Markets Shipping Compatibility (deliveryProfiles -> Market.delivery)",
+      "symptom": "Missing rates, rate-group ID changes, or duplicate delivery ETA alerts after Markets migration",
+      "root_cause": "Tiered price/weight rates configured in legacy deliveryProfiles not verified under Market.delivery",
+      "free_tool_url": "https://ratebeam.app/shopify-markets-shipping-compatibility-checker"
+    }
+  ],
+  "self_check_url": "https://ratebeam.app/shopify-ai-shipping-checker",
+  "chatgpt_guide_url": "https://ratebeam.app/can-chatgpt-see-shopify-shipping-rates"
+}
