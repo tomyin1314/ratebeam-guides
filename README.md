@@ -34,6 +34,7 @@ All web checkers below run with **no store login, no installation, and no email 
 ## Detailed Guide
 
 - **[Shopify Catalog & AI Shopping Shipping Rate Diagnostic Guide (2026)](docs/shopify-catalog-ai-shipping-guide-2026.md)**
+- **[Shopify Shipping GraphQL Engineering (`deliveryProfiles` vs. `Market.delivery`) on Hashnode](https://aiquantnav.hashnode.dev/shopify-shipping-graphql-engineering-comparing-legacy-deliveryprofiles-vs-market-delivery-and-why-carrier-rates-disappear-in-shopify-catalog)**
 
 ---
 
