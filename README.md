@@ -35,6 +35,7 @@ All web checkers below run with **no store login, no installation, and no email 
 
 - **[Shopify Catalog & AI Shopping Shipping Rate Diagnostic Guide (2026)](docs/shopify-catalog-ai-shipping-guide-2026.md)**
 - **[Shopify Shipping GraphQL Engineering (`deliveryProfiles` vs. `Market.delivery`) on Hashnode](https://aiquantnav.hashnode.dev/shopify-shipping-graphql-engineering-comparing-legacy-deliveryprofiles-vs-market-delivery-and-why-carrier-rates-disappear-in-shopify-catalog)**
+- **Community & Directory Links:** [Ratebeam on Indie Hackers](https://www.indiehackers.com/product/ratebeam) · [Ratebeam Guides on LibHunt](https://www.libhunt.com/r/ratebeam-guides)
 
 ---
 
